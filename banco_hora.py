@@ -63,7 +63,7 @@ elif funcionario_ == "adriano":
         st.markdown(f"### BANCO DE HORAS POR ANO | TOTAL= {total} min")
 
         for i in range(len(ano[0])):
-            st.markdown(f"### {ano[0][i]} : {ano[1][i]} min")
+            st.markdown(f"### {ano[0][i]} | {ano[1][i]} min")
         
         st.write("")
         st.write("")
@@ -72,7 +72,7 @@ elif funcionario_ == "adriano":
         total_mes = sum(mes[1])
         st.markdown(f"### BANCO DE HORAS DO ANO 2026 | TOTAL= {total_mes} min")
         for i in range(len(mes[0])):
-            st.markdown(f"### MÊS - {mes[0][i]} : {mes[1][i]} min")
+            st.markdown(f"### MÊS - {mes[0][i]} | {mes[1][i]} min")
         st.write("########################################################################################")
         
     else:
@@ -92,7 +92,7 @@ elif funcionario_ == "elionay":
         st.markdown(f"### BANCO DE HORAS POR ANO | TOTAL= {total} min")
 
         for i in range(len(ano[0])):
-            st.markdown(f"### {ano[0][i]} : {ano[1][i]} min")
+            st.markdown(f"### {ano[0][i]} | {ano[1][i]} min")
         
         st.write("")
         st.write("")
@@ -101,7 +101,7 @@ elif funcionario_ == "elionay":
         total_mes = sum(mes[1])
         st.markdown(f"### BANCO DE HORAS DO ANO 2026 | TOTAL= {total_mes} min")
         for i in range(len(mes[0])):
-            st.markdown(f"### MÊS - {mes[0][i]} : {mes[1][i]} min")
+            st.markdown(f"### MÊS - {mes[0][i]} | {mes[1][i]} min")
         st.write("########################################################################################")
         
     else:
@@ -120,7 +120,7 @@ elif funcionario_ == "fernando":
         st.markdown(f"### BANCO DE HORAS POR ANO | TOTAL= {total} min")
 
         for i in range(len(ano[0])):
-            st.markdown(f"### {ano[0][i]} : {ano[1][i]} min")
+            st.markdown(f"### {ano[0][i]} | {ano[1][i]} min")
         
         st.write("")
         st.write("")
@@ -129,7 +129,7 @@ elif funcionario_ == "fernando":
         total_mes = sum(mes[1])
         st.markdown(f"### BANCO DE HORAS DO ANO 2026 | TOTAL= {total_mes} min")
         for i in range(len(mes[0])):
-            st.markdown(f"### MÊS - {mes[0][i]} : {mes[1][i]} min")
+            st.markdown(f"### MÊS - {mes[0][i]} | {mes[1][i]} min")
         st.write("########################################################################################")
         
     else:
@@ -148,7 +148,7 @@ elif funcionario_ == "inacio":
         st.markdown(f"### BANCO DE HORAS POR ANO | TOTAL= {total} min")
 
         for i in range(len(ano[0])):
-            st.markdown(f"### {ano[0][i]} : {ano[1][i]} min")
+            st.markdown(f"### {ano[0][i]} | {ano[1][i]} min")
         
         st.write("")
         st.write("")
@@ -157,7 +157,7 @@ elif funcionario_ == "inacio":
         total_mes = sum(mes[1])
         st.markdown(f"### BANCO DE HORAS DO ANO 2026 | TOTAL= {total_mes} min")
         for i in range(len(mes[0])):
-            st.markdown(f"### MÊS - {mes[0][i]} : {mes[1][i]} min")
+            st.markdown(f"### MÊS - {mes[0][i]} | {mes[1][i]} min")
         st.write("########################################################################################")
         
     else:
@@ -176,7 +176,7 @@ elif funcionario_ == "joao":
         st.markdown(f"### BANCO DE HORAS POR ANO | TOTAL= {total} min")
 
         for i in range(len(ano[0])):
-            st.markdown(f"### {ano[0][i]} : {ano[1][i]} min")
+            st.markdown(f"### {ano[0][i]} | {ano[1][i]} min")
         
         st.write("")
         st.write("")
@@ -185,7 +185,7 @@ elif funcionario_ == "joao":
         total_mes = sum(mes[1])
         st.markdown(f"### BANCO DE HORAS DO ANO 2026 | TOTAL= {total_mes} min")
         for i in range(len(mes[0])):
-            st.markdown(f"### MÊS - {mes[0][i]} : {mes[1][i]} min")
+            st.markdown(f"### MÊS - {mes[0][i]} | {mes[1][i]} min")
         st.write("########################################################################################")
         
     else:
@@ -204,7 +204,7 @@ elif funcionario_ == "manoel":
         st.markdown(f"### BANCO DE HORAS POR ANO | TOTAL= {total} min")
 
         for i in range(len(ano[0])):
-            st.markdown(f"### {ano[0][i]} : {ano[1][i]} min")
+            st.markdown(f"### {ano[0][i]} | {ano[1][i]} min")
         
         st.write("")
         st.write("")
@@ -213,7 +213,7 @@ elif funcionario_ == "manoel":
         total_mes = sum(mes[1])
         st.markdown(f"### BANCO DE HORAS DO ANO 2026 | TOTAL= {total_mes} min")
         for i in range(len(mes[0])):
-            st.markdown(f"### MÊS - {mes[0][i]} : {mes[1][i]} min")
+            st.markdown(f"### MÊS - {mes[0][i]} | {mes[1][i]} min")
         st.write("########################################################################################")
         
     else:
@@ -232,7 +232,7 @@ elif funcionario_ == "rodrigo":
         st.markdown(f"### BANCO DE HORAS POR ANO | TOTAL= {total} min")
 
         for i in range(len(ano[0])):
-            st.markdown(f"### {ano[0][i]} : {ano[1][i]} min")
+            st.markdown(f"### {ano[0][i]} | {ano[1][i]} min")
         
         st.write("")
         st.write("")
@@ -241,7 +241,7 @@ elif funcionario_ == "rodrigo":
         total_mes = sum(mes[1])
         st.markdown(f"### BANCO DE HORAS DO ANO 2026 | TOTAL= {total_mes} min")
         for i in range(len(mes[0])):
-            st.markdown(f"### MÊS - {mes[0][i]} : {mes[1][i]} min")
+            st.markdown(f"### MÊS - {mes[0][i]} | {mes[1][i]} min")
         st.write("########################################################################################")
         
     else:
@@ -260,7 +260,7 @@ elif funcionario_ == "samuel":
         st.markdown(f"### BANCO DE HORAS POR ANO | TOTAL= {total} min")
 
         for i in range(len(ano[0])):
-            st.markdown(f"### {ano[0][i]} : {ano[1][i]} min")
+            st.markdown(f"### {ano[0][i]} | {ano[1][i]} min")
         
         st.write("")
         st.write("")
@@ -269,7 +269,7 @@ elif funcionario_ == "samuel":
         total_mes = sum(mes[1])
         st.markdown(f"### BANCO DE HORAS DO ANO 2026 | TOTAL= {total_mes} min")
         for i in range(len(mes[0])):
-            st.markdown(f"### MÊS - {mes[0][i]} : {mes[1][i]} min")
+            st.markdown(f"### MÊS - {mes[0][i]} | {mes[1][i]} min")
         st.write("########################################################################################")
         
     else:
@@ -288,7 +288,7 @@ elif funcionario_ == "thiago":
         st.markdown(f"### BANCO DE HORAS POR ANO | TOTAL= {total} min")
 
         for i in range(len(ano[0])):
-            st.markdown(f"### {ano[0][i]} : {ano[1][i]} min")
+            st.markdown(f"### {ano[0][i]} | {ano[1][i]} min")
         
         st.write("")
         st.write("")
@@ -297,7 +297,7 @@ elif funcionario_ == "thiago":
         total_mes = sum(mes[1])
         st.markdown(f"### BANCO DE HORAS DO ANO 2026 | TOTAL= {total_mes} min")
         for i in range(len(mes[0])):
-            st.markdown(f"### MÊS - {mes[0][i]} : {mes[1][i]} min")
+            st.markdown(f"### MÊS - {mes[0][i]} | {mes[1][i]} min")
         st.write("########################################################################################")
         
     else:
@@ -316,7 +316,7 @@ elif funcionario_ == "toin":
         st.markdown(f"### BANCO DE HORAS POR ANO | TOTAL= {total} min")
 
         for i in range(len(ano[0])):
-            st.markdown(f"### {ano[0][i]} : {ano[1][i]} min")
+            st.markdown(f"### {ano[0][i]} | {ano[1][i]} min")
         
         st.write("")
         st.write("")
@@ -325,7 +325,7 @@ elif funcionario_ == "toin":
         total_mes = sum(mes[1])
         st.markdown(f"### BANCO DE HORAS DO ANO 2026 | TOTAL= {total_mes} min")
         for i in range(len(mes[0])):
-            st.markdown(f"### MÊS - {mes[0][i]} : {mes[1][i]} min")
+            st.markdown(f"### MÊS - {mes[0][i]} | {mes[1][i]} min")
         st.write("########################################################################################")
         
     else:
